@@ -1,0 +1,79 @@
+{
+  "manifest_version": 3,
+  "name": "Workspace Tabs",
+  "version": "0.1.0",
+  "description": "Send the current tab to a Firefox window on another Hyprland workspace.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "workspace-tabs@ateon.ch",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "commands": {
+    "send-1": {
+      "suggested_key": {
+        "default": "Alt+Shift+1"
+      },
+      "description": "Send tab to workspace 1"
+    },
+    "send-2": {
+      "suggested_key": {
+        "default": "Alt+Shift+2"
+      },
+      "description": "Send tab to workspace 2"
+    },
+    "send-3": {
+      "suggested_key": {
+        "default": "Alt+Shift+3"
+      },
+      "description": "Send tab to workspace 3"
+    },
+    "send-4": {
+      "suggested_key": {
+        "default": "Alt+Shift+4"
+      },
+      "description": "Send tab to workspace 4"
+    },
+    "send-5": {
+      "suggested_key": {
+        "default": "Alt+Shift+5"
+      },
+      "description": "Send tab to workspace 5"
+    },
+    "send-6": {
+      "suggested_key": {
+        "default": "Alt+Shift+6"
+      },
+      "description": "Send tab to workspace 6"
+    },
+    "send-7": {
+      "suggested_key": {
+        "default": "Alt+Shift+7"
+      },
+      "description": "Send tab to workspace 7"
+    },
+    "send-8": {
+      "suggested_key": {
+        "default": "Alt+Shift+8"
+      },
+      "description": "Send tab to workspace 8"
+    },
+    "send-9": {
+      "suggested_key": {
+        "default": "Alt+Shift+9"
+      },
+      "description": "Send tab to workspace 9"
+    }
+  }
+}
